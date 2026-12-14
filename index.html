@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#F6F7F9">
+<title>EduPeer · E-posta onayı</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='11' fill='%232442C8'/%3E%3Ctext x='18' y='23' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='22' fill='white'%3Ee%3C/text%3E%3Crect x='9' y='26' width='18' height='4' rx='2' fill='%23EEFF4F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700;800&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,700..800&family=Shantell+Sans:wght@400..600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F6F7F9;--grid:#E6EAF1;--ink:#141A33;--ink2:#2B3352;--blue:#2442C8;--red:#CC3326;--fosfor:#EEFF4F;--sheet2:#232A47;--muted:#C3C9DA}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px;font:17px/1.45 'Atkinson Hyperlegible Next',Verdana,system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:clip}
+.page{width:100%;max-width:440px;flex:1;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:10px;padding:28px 24px 0}
+.logo{width:36px;height:36px;border-radius:11px;background:var(--blue);position:relative;display:flex;align-items:center;justify-content:center;flex:none}
+.logo span{font:800 24px/1 'Bricolage Grotesque',system-ui,sans-serif;color:#fff;margin-top:-5px}
+.logo i{position:absolute;left:9px;right:9px;bottom:7px;height:5px;border-radius:3px;background:var(--fosfor)}
+.word{font:800 22px/1 'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.03em}
+main,section{flex:1;display:flex;flex-direction:column}
+section[hidden]{display:none}
+.top{flex:1;display:flex;flex-direction:column;justify-content:center;padding:24px 24px 36px}
+.art{position:relative;height:200px;flex:none}
+.stamp{--r:-11deg;position:absolute;left:6px;top:14px;width:156px;height:156px;border-radius:50%;background:var(--red);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;transform:rotate(var(--r));animation:thump .55s cubic-bezier(.2,.9,.3,1.25) .2s both}
+.stamp::before{content:"";position:absolute;inset:6px;border-radius:50%;border:1.5px solid rgba(255,255,255,.75)}
+.stamp small{font-size:10px;font-weight:800;letter-spacing:.14em;line-height:1}
+.stamp b{font:800 58px/.95 'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.03em}
+.stamp svg{display:block;margin:2px 0}
+.stamp.dash{background:transparent;border:2.5px dashed currentColor;color:#C02F25}
+.stamp.dash::before{display:none}
+.stamp.blue{color:var(--blue);--r:7deg}
+.note{position:absolute;left:184px;top:30px;font:400 16px/1.25 'Shantell Sans','Comic Sans MS',cursive;color:var(--blue);transform:rotate(-4deg)}
+h1{margin:0;font:800 40px/1.02 'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.035em;text-wrap:balance}
+mark{background:linear-gradient(transparent 50%,var(--fosfor) 50%,var(--fosfor) 92%,transparent 92%);color:inherit;padding:0 4px;margin:0 -4px}
+.top p{margin:10px 0 0;color:var(--ink2)}
+.sheet{margin-top:auto;background:var(--ink);color:#fff;border-radius:32px 32px 0 0;padding:24px 24px calc(34px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:12px;box-shadow:0 -18px 40px rgba(20,26,51,.18)}
+.ico{width:56px;height:56px;border-radius:18px;background:var(--sheet2);display:flex;align-items:center;justify-content:center;color:var(--fosfor)}
+.sheet h2{margin:0;font:800 26px/1.1 'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.02em}
+.sheet p{margin:0;font-size:16px;color:var(--muted)}
+@keyframes thump{0%{opacity:0;transform:rotate(var(--r)) scale(1.7)}60%{opacity:1;transform:rotate(var(--r)) scale(.93)}100%{opacity:1;transform:rotate(var(--r)) scale(1)}}
+@media (prefers-reduced-motion:reduce){.stamp{animation:none}}
+@media (max-width:359px){h1{font-size:33px}.stamp{width:132px;height:132px}.note{left:154px}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="logo" aria-hidden="true"><span>e</span><i></i></div>
+    <span class="word">EduPeer</span>
+  </header>
+
+  <main>
+    <section data-state="ok" hidden>
+      <div class="top">
+        <div class="art" aria-hidden="true">
+          <div class="stamp">
+            <small>OKUL E-POSTASI</small>
+            <svg width="62" height="62" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+            <small>DOĞRULANDI</small>
+          </div>
+          <div class="note">artık resmen<br>kampüstesin ↓</div>
+        </div>
+        <h1>E-postan <mark>onaylandı.</mark></h1>
+        <p>Hesabın hazır.</p>
+      </div>
+      <div class="sheet">
+        <div class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M11 18h2"/></svg></div>
+        <h2>Uygulamaya dön.</h2>
+        <p>Okul e-postan ve şifrenle giriş yap. Bu sekmeyi kapatabilirsin.</p>
+      </div>
+    </section>
+
+    <section data-state="bad" hidden>
+      <div class="top">
+        <div class="art" aria-hidden="true">
+          <div class="stamp dash" style="--r:-6deg">
+            <small>BAĞLANTI</small>
+            <b>!</b>
+            <small>GEÇERSİZ</small>
+          </div>
+          <div class="note">olur böyle,<br>dert etme ↓</div>
+        </div>
+        <h1>Bu bağlantı <mark>geçersiz.</mark></h1>
+        <p>Süresi dolmuş ya da daha önce kullanılmış.</p>
+      </div>
+      <div class="sheet">
+        <div class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h3a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-3"/><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/></svg></div>
+        <h2>Önce giriş yapmayı dene.</h2>
+        <p>Hesabın zaten onaylıysa girersin. Giremezsen uygulamada aynı e-postayla yeniden kayıt ol, yeni bir bağlantı gelir.</p>
+      </div>
+    </section>
+
+    <section data-state="idle">
+      <div class="top">
+        <div class="art" aria-hidden="true">
+          <div class="stamp dash blue">
+            <small>EDUPEER</small>
+            <b>@</b>
+            <small>ONAY</small>
+          </div>
+        </div>
+        <h1>E-posta <mark>onay</mark> sayfası.</h1>
+        <p>Okul e-postana gelen bağlantıya tıklayınca burası açılır.</p>
+      </div>
+      <div class="sheet">
+        <div class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M11 18h2"/></svg></div>
+        <h2>Uygulamaya dön.</h2>
+        <p>EduPeer'de okul e-postanla giriş yapabilirsin.</p>
+      </div>
+    </section>
+  </main>
+</div>
+<script>
+{
+  // Supabase onaydan sonra buraya yönlendirir. Sonucu adresin #... kısmından okuruz.
+  // Adresteki oturum anahtarları hiçbir yere gönderilmez ve hemen adresten silinir.
+  const hash = new URLSearchParams(location.hash.slice(1));
+  const query = new URLSearchParams(location.search);
+  const get = (key) => hash.get(key) || query.get(key);
+
+  let state = 'idle';
+  if (get('error') || get('error_code') || get('error_description')) {
+    state = 'bad';
+  } else if ((get('access_token') && get('type') !== 'recovery') || query.get('code')) {
+    state = 'ok';
+  }
+
+  if (location.hash || location.search) {
+    history.replaceState(null, '', location.pathname);
+  }
+  for (const section of document.querySelectorAll('section[data-state]')) {
+    section.hidden = section.dataset.state !== state;
+  }
+}
+</script>
+</body>
+</html>
